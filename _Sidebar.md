@@ -8,6 +8,7 @@
     * [Meeting-2020-10-02](https://github.com/nyu-mlab/router-scraper/wiki/Meeting-2020-10-02)
     * [Meeting-2020-10-08](https://github.com/nyu-mlab/router-scraper/wiki/Meeting-2020-10-08)
     * [Meeting-2020-10-12](https://github.com/nyu-mlab/router-scraper/wiki/Meeting-2020-10-12)
+    * [Meeting-2020-10-16](https://github.com/nyu-mlab/router-scraper/wiki/Meeting-2020-10-16)
 
   * Helpful Sources
     * [Selenium-setup-proxy](https://github.com/nyu-mlab/router-scraper/wiki/Selenium-setup-proxy)
