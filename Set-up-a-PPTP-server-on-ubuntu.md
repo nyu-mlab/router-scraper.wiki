@@ -1,7 +1,23 @@
 Setting `PPTP` on ubuntu 20.04 based on this instruction [PPTPServer](https://help.ubuntu.com/community/PPTPServer), but two points to notice:
 - To configure the pptpd
   ```
-  # sudo nano /etc/pptpd.conf
+  sudo nano /etc/pptpd.conf
   ```
-- When `Add server IP and client IP to the file /etc/pptpd.conf` part, make sure `localip 192.168.0.1` is different from your router's IP address.
-- For `Add forward rule in iptables` part, instead of editing `/etc/rc.local`, we can just do `sudo iptables -t nat -A POSTROUTING -o eth0 -j MASQUERADE`
+- Add server IP and client IP to the file `/etc/pptpd.conf`, make sure `localip 192.168.0.150` is different from your router's IP address.
+  ```
+  localip 192.168.0.150
+  remoteip 192.168.0.234-238
+  ```
+- For `Add forward rule in iptables` part, instead of editing `/etc/rc.local` like the instruction said, we can just do
+  ```
+  sudo iptables -t nat -A POSTROUTING -o eth0 -j MASQUERADE
+  ```
+- And make sure `pptpd` service is runnning
+  ```
+  service --status-all
+  ```
+  If not, do
+  ```
+  sudo /etc/init.d/pptpd restart
+  ```
+To test this `pptp` server work, we can open Wireshark to track the packets:
