@@ -20,4 +20,5 @@ Setting `PPTP` on ubuntu 20.04 based on this instruction [PPTPServer](https://he
   ```
   sudo /etc/init.d/pptpd restart
   ```
-To test this `pptp` server work, we can open Wireshark to track the packets:
+To test this `pptp` server work, we can do a simple lab using Wireshark(This lab is only tested on a local network, you may also run this on AWS EC2 or GENI):
+1. Set up a local environment
