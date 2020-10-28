@@ -15,3 +15,4 @@
   * Helpful Sources
     * [Selenium-setup-proxy](https://github.com/nyu-mlab/router-scraper/wiki/Selenium-setup-proxy)
     * [Prevent-selenium-detection](https://github.com/nyu-mlab/router-scraper/wiki/Prevent-selenium-detection)
+    * [Set-up-a-PPTP-server-on-ubuntu](https://github.com/nyu-mlab/router-scraper/wiki/Set-up-a-PPTP-server-on-ubuntu)
