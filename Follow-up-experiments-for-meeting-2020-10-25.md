@@ -25,7 +25,7 @@ This experiment captures the packets on the `L2TP` VPN server from the connected
     Cellphone MAC Address:  94-D0-0D-46-58-17
 ```
 
-## pcap file discrption
+## pcap file description
 Note: Before the test, I have closed all applications on computer and cellphone, but the data may still include some packets that we don't need.
 
 For `.pcap` file, I use the following command:
@@ -49,3 +49,5 @@ tcpdump -s 0 -n -e -i eth0 port 1701 > xxx.txt
 3. Cellphone visit https://mlab.engineering.nyu.edu/ via browser
   - phone_web.pcap
   - phone_web_command_line.txt (This is the command line output)
+
+File access link: https://drive.google.com/drive/folders/1hYg3iwKjxWxkyp_pnU1IkMMVbPcWczJc?usp=sharing
