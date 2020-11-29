@@ -50,7 +50,7 @@ tcpdump -s 0 -n -e -i eth0 port 1701 > xxx.txt
   - phone_web.pcap
   - phone_web_command_line.txt (This is the command line output)
 
-4. Google Home Idel 2 minutes
+4. Google Home Idles 2 minutes
   - google_home_idele_2min.pcap
 
 5. Google Home interacts with the question "What's the weather today?"
