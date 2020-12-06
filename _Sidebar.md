@@ -21,5 +21,5 @@
     * [Selenium-setup-proxy](https://github.com/nyu-mlab/router-scraper/wiki/Selenium-setup-proxy)
     * [Prevent-selenium-detection](https://github.com/nyu-mlab/router-scraper/wiki/Prevent-selenium-detection)
     * [Set-up-a-PPTP-server-on-ubuntu](https://github.com/nyu-mlab/router-scraper/wiki/Set-up-a-PPTP-server-on-ubuntu)
-    * [Follow-up-experiments-for-meeting-2020-10-25](https://github.com/nyu-mlab/router-scraper/wiki/Follow-up-experiments-for-meeting-2020-10-25)
+    * [L2TP server captured data 1](https://github.com/nyu-mlab/router-scraper/wiki/L2TP server captured data 1)
     * [Router-support-for-L2TP](https://github.com/nyu-mlab/router-scraper/wiki/Router-support-for-L2TP)
