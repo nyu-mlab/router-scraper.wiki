@@ -23,3 +23,4 @@
     * [Set-up-a-PPTP-server-on-ubuntu](https://github.com/nyu-mlab/router-scraper/wiki/Set-up-a-PPTP-server-on-ubuntu)
     * [Router-support-for-L2TP](https://github.com/nyu-mlab/router-scraper/wiki/Router-support-for-L2TP)
     * [L2TP-server-captured-data-1](https://github.com/nyu-mlab/router-scraper/wiki/L2TP-server-captured-data-1)
+    * [L2TP-server-captured-data-2](https://github.com/nyu-mlab/router-scraper/wiki/L2TP-server-captured-data-2)
