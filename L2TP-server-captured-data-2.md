@@ -39,7 +39,7 @@ tcpdump -s 0 -n -e -i eth0 port 1701 -w xxx.pcap
 
 1. `multidevice_short.pcap`
 
-  Three devices connected to the Router, 
+  Three devices connected to the Router, also including handshake and setup VPN packets at the very beginning.
   - Computer:         Access "Google" and "Github" webpage
   - Cellphone:        Wechat
   - Google Home Mini: Ask "What's the weather?"
